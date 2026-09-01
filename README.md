@@ -9,6 +9,3 @@ leave the phone.
 - 🔏 end-to-end encryption into attested TEEs on the near.ai path — [what the app verifies, and what it doesn't](https://github.com/teemoonai/teemoon-ios/blob/main/ATTESTATION.md)
 - 🧾 [per-model source audits](https://github.com/teemoonai/audits), keyed to exact attested identities
 - 🌐 [teemoon.ai](https://teemoon.ai) · [@garryj](https://x.com/garryj)
-
-the house rule: copy that claims more than the code verifies is a security
-bug, same severity as a missing check.
