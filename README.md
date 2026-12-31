@@ -4,7 +4,7 @@ teemoon is a chat app for iPhone and Android. your phone talks straight to the m
 
 - 📱 [App Store](https://apps.apple.com/app/id6762371161), iPhone
 - 🤖 [Google Play](https://play.google.com/store/apps/details?id=ai.teemoon) or [the APK](https://github.com/teemoonai/teemoon-android/releases/latest), Android
-- 1.3.0 needs iOS 26 or Android 14. older phones stay on 1.2.1.
+- 1.3.1 needs iOS 26 or Android 14. older phones stay on 1.2.1.
 
 **what it works with**
 
