@@ -4,7 +4,7 @@ teemoon is a chat app for iPhone and Android. your phone talks straight to the m
 
 - 📱 [App Store](https://apps.apple.com/app/id6762371161), iPhone
 - 🤖 [Google Play](https://play.google.com/store/apps/details?id=ai.teemoon) or [the APK](https://github.com/teemoonai/teemoon-android/releases/latest), Android
-- 1.3.1 needs iOS 26 or Android 14. older phones stay on 1.2.1.
+- needs iOS 26 or Android 14. older phones stay on 1.2.1.
 
 **what it works with**
 
@@ -16,7 +16,7 @@ teemoon is a chat app for iPhone and Android. your phone talks straight to the m
 **the code**
 
 - 🔍 [teemoon-ios](https://github.com/teemoonai/teemoon-ios) and [teemoon-android](https://github.com/teemoonai/teemoon-android), AGPL-3.0
-- 🧾 [audits](https://github.com/teemoonai/audits) of each app release and of near.ai's models. they're teemoon's own, made with AI, not an outside firm's.
+- 🧾 [audits](https://github.com/teemoonai/audits) of each app release and of near.ai's models. they're teemoon's own, not an outside firm's. the newest are made with Claude Fable 5.2, an AI model by Anthropic.
 - 🔑 the APK and the Google Play version share one signing certificate. check it before you install: `8A:20:9E:D1:B6:94:AA:B9:B4:8E:1F:C2:10:C0:79:FB:12:44:C1:63:D5:8D:BB:9C:50:58:A8:E0:64:B7:4C:A8`
 
 🌐 [teemoon.ai](https://teemoon.ai) · [@garryj](https://x.com/garryj)
